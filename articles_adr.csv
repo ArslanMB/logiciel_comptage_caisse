@@ -1,0 +1,42 @@
+article,prix_eur,categorie,sous_categorie,alcoolisee
+Bouteille cidre 33cL,3.0,Boisson,Cidre (Bouteille),True
+Café,0.5,Boisson,Café,False
+Cappuccino,0.8,Boisson,Café,False
+Demi 1664 blanche,2.5,Boisson,Bière (Demi),True
+Demi bête rouge,2.5,Boisson,Bière (Demi),True
+Demi cidre,2.0,Boisson,Cidre (Demi),True
+Demi grim blonde,2.5,Boisson,Bière (Demi),True
+Demi tuborg,2.0,Boisson,Bière (Demi),True
+Demi éléphant,2.5,Boisson,Bière (Demi),True
+Elephant pinte,4.0,Boisson,Bière (Pinte),True
+Espresso,1.0,Boisson,Café,False
+Pinte 1664 blanche,4.0,Boisson,Bière (Pinte),True
+Pinte bête rouge,4.0,Boisson,Bière (Pinte),True
+Pinte grim blonde,4.0,Boisson,Bière (Pinte),True
+Pinte éléphant,4.0,Boisson,Bière (Pinte),True
+pinte cidre,3.5,Boisson,Cidre (Pinte),True
+pinte tuborg,3.5,Boisson,Bière (Pinte),True
+soft,1.2,Boisson,Soft,False
+Ecocup,1.0,Consigne,Consigne gobelet,False
+BM,4.0,Nourriture,Burger/Menu,False
+Barre lion,1.0,Nourriture,Confiserie,False
+Beignet,2.0,Nourriture,Pâtisserie,False
+Brookie,2.0,Nourriture,Pâtisserie,False
+Carrot cake,2.0,Nourriture,Pâtisserie,False
+Cheese,2.0,Nourriture,Burger,False
+Chicken,4.0,Nourriture,Burger,False
+Chips bouton d’or,2.5,Nourriture,Snack sec,False
+Cookie,2.0,Nourriture,Pâtisserie,False
+Croissant,0.8,Nourriture,Viennoiserie,False
+Frites,1.5,Nourriture,Snack chaud,False
+Kinder Bueno,1.5,Nourriture,Confiserie,False
+M,5.0,Nourriture,Menu burger,False
+M Végé,5.0,Nourriture,Menu burger (végétarien),False
+Mozza sticks,4.0,Nourriture,Snack chaud,False
+Muffin,2.0,Nourriture,Pâtisserie,False
+Pain au chocolat,0.8,Nourriture,Viennoiserie,False
+Potatoes,1.5,Nourriture,Snack chaud,False
+Quiche,3.5,Nourriture,Snack/Plat,False
+Saucisson Justin Bridou,3.5,Nourriture,Snack froid,False
+Tenders,4.5,Nourriture,Snack chaud,False
+Éclair,2.0,Nourriture,Pâtisserie,False
