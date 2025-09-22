@@ -40,3 +40,32 @@ Quiche,3.5,Nourriture,Snack/Plat,False
 Saucisson Justin Bridou,3.5,Nourriture,Snack froid,False
 Tenders,4.5,Nourriture,Snack chaud,False
 Éclair,2.0,Nourriture,Pâtisserie,False
+Z-ADR BM,3.0,Z-ADR,Burger/Menu,False
+Z-ADR Carrot Cake,1.8,Z-ADR,Pâtisserie,False
+Z-ADR Cheese,1.5,Z-ADR,Burger,False
+Z-ADR Chicken,3.0,Z-ADR,Burger,False
+Z-ADR Chips,2.5,Z-ADR,Snack sec,False
+Z-ADR Cookies,1.8,Z-ADR,Pâtisserie,False
+Z-ADR Frites,1.5,Z-ADR,Snack chaud,False
+Z-ADR Justin Bridou,3.5,Z-ADR,Snack froid,False
+Z-ADR Lion,1.0,Z-ADR,Confiserie,False
+Z-ADR M,4.0,Z-ADR,Menu burger,False
+Z-ADR M Végé,4.0,Z-ADR,Menu burger (végétarien),False
+Z-ADR Mozza sticks,3.0,Z-ADR,Snack chaud,False
+Z-ADR Muffin,1.8,Z-ADR,Pâtisserie,False
+Z-ADR Otcho,2.8,Z-ADR,Burger,False
+Z-ADR Pinte Elephant,3.5,Z-ADR,Bière (Pinte),True
+Z-ADR Pinte bête rouge,3.5,Z-ADR,Bière (Pinte),True
+Z-ADR Potatoes,1.5,Z-ADR,Snack chaud,False
+Z-ADR Quiche,2.5,Z-ADR,Snack/Plat,False
+Z-ADR Soda,1.1,Z-ADR,Soft,False
+Z-ADR Wrap,2.5,Z-ADR,Snack chaud,False
+Z-ADR Wraps,2.5,Z-ADR,Snack chaud,False
+Z-ADR kinder Bueno,1.4,Z-ADR,Confiserie,False
+Z-ADR maxi beignet,1.8,Z-ADR,Pâtisserie,False
+Z-ADR pinte 1664 blanche,3.5,Z-ADR,Bière (Pinte),True
+Z-ADR pinte Tuborg,3.0,Z-ADR,Bière (Pinte),True
+Z-ADR pinte cidre,2.8,Z-ADR,Cidre (Pinte),True
+Z-ADR pinte grim Blonde,3.5,Z-ADR,Bière (Pinte),True
+Z-ADR tenders,3.5,Z-ADR,Snack chaud,False
+Z-ADR Éclair,1.8,Z-ADR,Pâtisserie,False
